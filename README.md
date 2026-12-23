@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/gayatri-gavhane-580101332">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="https://gayu554.github.io/Gayatri-Portfolio">
+  <a href="https://gayu554.github.io/myportfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
