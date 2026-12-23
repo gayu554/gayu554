@@ -102,4 +102,10 @@ A desktop-based banking project developed to practice Java database connectivity
 
 **“Learn consistently. Build meaningfully. Grow every day.”** 🌱
 
-</div>
+</div> 
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gayu554&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gayu554&layout=compact&theme=tokyonight)
