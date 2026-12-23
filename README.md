@@ -115,3 +115,6 @@ A desktop-based banking project developed to practice Java database connectivity
 
 </div> 
 
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=gayu554&color=blue&style=flat-square&label=Profile+Views)
