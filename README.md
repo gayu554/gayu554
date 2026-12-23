@@ -88,17 +88,6 @@ A desktop-based banking project developed to practice Java database connectivity
 - 📜 **NPTEL Programming in Java** — Elite Certificate, 77%.
 - 💼 Completed a **Full Stack Development Internship** at Thiranex.
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gayu554&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gayu554&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=gayu554&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
 ## 🤝 Connect With Me
 
 <p>
